@@ -1,6 +1,6 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0f17,45:2e1065,100:7c3aed&height=200&section=header&text=Saravanan%20A&fontSize=50&fontColor=f5f3ff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20Data%20Science&descAlignY=60&descSize=16&descColor=ddd6fe" width="100%" alt="Saravanan A Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0f17,50:2e1065,100:7c3aed&height=220&section=header&text=Saravanan%20A&fontSize=55&fontColor=f5f3ff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Turning%20Ideas%20Into%20Solutions&descAlignY=60&descSize=17&descColor=ddd6fe" width="100%" alt="Saravanan A - Full Stack Developer" />
+</div>
 
 <a href="https://github.com/saravanan2212-ai">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1200&color=C4B5FD&center=true&vCenter=true&width=640&lines=B.Tech+AI+%26+Data+Science+%40+Kings+Engineering+College;Full+Stack+Developer+%E2%80%A2+React+%7C+TypeScript+%7C+Node.js;Applied+ML+%26+Cloud+Infrastructure+(AWS)" alt="Typing Introduction" />
@@ -25,17 +25,25 @@
 
 ---
 
+
 ## About Me
 
-I'm **Saravanan A**, a B.Tech Artificial Intelligence & Data Science student at **Kings Engineering College** (2024–2028), based in Tamil Nadu, India.
+Hey! I'm **Saravanan A** — a Full Stack Developer in the making and a B.Tech AI & Data Science student at **Kings Engineering College**.
 
-I'm an aspiring **Full Stack Developer** passionate about building responsive websites, modern web applications, and practical software solutions.
+I enjoy transforming ideas into real-world digital experiences. From designing clean user interfaces to developing functional web applications, I love building things that solve practical problems.
 
-- **Core Focus:** Full Stack Development using React, JavaScript, TypeScript, Node.js and SQL.
-- **Programming:** Python, Java, C++ and Data Structures & Algorithms.
-- **Interests:** Web Development, Backend Engineering and Cloud Technologies.
-- **Currently Exploring:** Building scalable applications and improving my development skills.
-- **Opportunities:** Open to Full Stack Developer and Software Development internship opportunities.
+### What I Do
+
+- **Frontend:** Building responsive and user-friendly interfaces with React, JavaScript and TypeScript.
+- **Backend:** Developing application logic and APIs using Node.js and Express.
+- **Database:** Working with SQL, MySQL, PostgreSQL and Supabase.
+- **Development:** Building practical projects, exploring new technologies and continuously improving my skills.
+
+### My Goal
+
+To become a skilled Full Stack Developer by creating meaningful products, solving real-world problems and continuously learning through hands-on development.
+
+**Open to:** Full Stack Development opportunities, internships and collaborations.
 
 ## Technical Skills
 
